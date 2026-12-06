@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4a1018">
+  <title>شب یلدا؛ قصه‌ی ماندگار تاریکی و روشنایی</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; background: #210b10; color: #fff3df;
+      font-family: Tahoma, Arial, sans-serif;
+    }
+    header {
+      padding: 28px 16px 22px; text-align: center;
+      background: linear-gradient(145deg, #7a202b, #310d16);
+      border-bottom: 2px solid #b77b45;
+    }
+    h1 { margin: 0 0 8px; color: #ffe2b3; font-size: clamp(22px, 4vw, 34px); }
+    header p { margin: 0; color: #f0d0ad; }
+    .audio-box {
+      width: min(900px, calc(100% - 24px)); margin: 22px auto;
+      padding: 18px; border: 1px solid #a96a4a; border-radius: 16px;
+      background: #3a171d; text-align: center;
+    }
+    .audio-box h2 { margin: 0 0 12px; font-size: 19px; color: #ffe2b3; }
+    audio { display: block; width: 100%; }
+    .reader {
+      width: min(1100px, calc(100% - 20px)); margin: 0 auto 34px;
+      background: #fff; border-radius: 8px; overflow: hidden;
+      box-shadow: 0 10px 32px #0008;
+    }
+    .reader iframe {
+      display: block; width: 100%; height: 85vh; min-height: 650px;
+      border: 0; background: #eee;
+    }
+    .fallback { padding: 14px; text-align: center; color: #f6dfc3; }
+    .fallback a { color: #ffd18e; }
+    footer { padding: 18px; text-align: center; color: #d7b79a; }
+    @media (max-width: 600px) {
+      .reader iframe { height: 78vh; min-height: 520px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>شب یلدا؛ قصه‌ی ماندگار تاریکی و روشنایی</h1>
+    <p>روایتی از آیین‌ها، امید و دورهمی‌های ایرانی</p>
+  </header>
+
+  <section class="audio-box">
+    <h2>🎵 صدای شب یلدا</h2>
+    <audio controls preload="metadata">
+      <source src="yalda-audio.mp3" type="audio/mpeg">
+      مرورگر شما از پخش صوت پشتیبانی نمی‌کند.
+    </audio>
+  </section>
+
+  <main class="reader">
+    <iframe
+      src="yalda-research.pdf#toolbar=1&navpanes=0&scrollbar=1"
+      title="تحقیق کامل شب یلدا"
+      loading="eager">
+    </iframe>
+    <div class="fallback">
+      اگر PDF داخل صفحه باز نشد،
+      <a href="yalda-research.pdf" target="_blank" rel="noopener">تحقیق شب یلدا را اینجا باز کن</a>.
+    </div>
+  </main>
+
+  <footer>یلدا یعنی کنار هم بودن، امید داشتن و باور به طلوع روشنایی ✨</footer>
+</body>
+</html>
